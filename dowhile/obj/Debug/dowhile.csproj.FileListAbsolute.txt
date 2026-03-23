@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\dowhile\bin\Debug\dowhile.exe.config
+D:\CSharp\ConsoleApp3\dowhile\bin\Debug\dowhile.exe
+D:\CSharp\ConsoleApp3\dowhile\bin\Debug\dowhile.pdb
+D:\CSharp\ConsoleApp3\dowhile\obj\Debug\dowhile.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\dowhile\obj\Debug\dowhile.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\dowhile\obj\Debug\dowhile.exe
+D:\CSharp\ConsoleApp3\dowhile\obj\Debug\dowhile.pdb

@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\shijian1\bin\Debug\shijian1.exe.config
+D:\CSharp\ConsoleApp3\shijian1\bin\Debug\shijian1.exe
+D:\CSharp\ConsoleApp3\shijian1\bin\Debug\shijian1.pdb
+D:\CSharp\ConsoleApp3\shijian1\obj\Debug\shijian1.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\shijian1\obj\Debug\shijian1.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\shijian1\obj\Debug\shijian1.exe
+D:\CSharp\ConsoleApp3\shijian1\obj\Debug\shijian1.pdb

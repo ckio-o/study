@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\for\bin\Debug\@for.exe.config
+D:\CSharp\ConsoleApp3\for\bin\Debug\@for.exe
+D:\CSharp\ConsoleApp3\for\bin\Debug\@for.pdb
+D:\CSharp\ConsoleApp3\for\obj\Debug\for.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\for\obj\Debug\for.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\for\obj\Debug\@for.exe
+D:\CSharp\ConsoleApp3\for\obj\Debug\@for.pdb

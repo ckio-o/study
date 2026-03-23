@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\while\bin\Debug\@while.exe.config
+D:\CSharp\ConsoleApp3\while\bin\Debug\@while.exe
+D:\CSharp\ConsoleApp3\while\bin\Debug\@while.pdb
+D:\CSharp\ConsoleApp3\while\obj\Debug\while.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\while\obj\Debug\while.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\while\obj\Debug\@while.exe
+D:\CSharp\ConsoleApp3\while\obj\Debug\@while.pdb

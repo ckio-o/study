@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\continue break\bin\Debug\continue break.exe.config
+D:\CSharp\ConsoleApp3\continue break\bin\Debug\continue break.exe
+D:\CSharp\ConsoleApp3\continue break\bin\Debug\continue break.pdb
+D:\CSharp\ConsoleApp3\continue break\obj\Debug\continue break.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\continue break\obj\Debug\continue break.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\continue break\obj\Debug\continue break.exe
+D:\CSharp\ConsoleApp3\continue break\obj\Debug\continue break.pdb

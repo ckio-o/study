@@ -1,0 +1,22 @@
+<Solution>
+  <Project Path="D:/CSharp/ConsoleApp3/Action/Actionfunc.csproj" Id="a1eb95b0-7898-4e4a-b523-c66ef8e94050" />
+  <Project Path="D:/CSharp/ConsoleApp3/canshu/canshu.csproj" Id="742b4b3e-e5af-4a84-b889-bedf82c5c054" />
+  <Project Path="D:/CSharp/ConsoleApp3/ConsoleApp1/parentclass.csproj" Id="0a9221aa-9cc1-4bc9-b6f2-a4d7986304c2" />
+  <Project Path="D:/CSharp/ConsoleApp3/ConsoleApp2/shijian4.csproj" Id="19588331-93a3-4493-882b-40fe3f44bb40" />
+  <Project Path="D:/CSharp/ConsoleApp3/ConsoleApp3/ConsoleApp3.csproj" Id="4fb5c8f9-d69a-449e-9167-1e18e8a90063" />
+  <Project Path="D:/CSharp/ConsoleApp3/continue break/continue break.csproj" Id="862b9018-14e4-4c80-bd28-7cac14d4d67b" />
+  <Project Path="D:/CSharp/ConsoleApp3/dowhile/dowhile.csproj" Id="ef60fcf7-b8e8-4958-8553-455e6a79bdd1" />
+  <Project Path="D:/CSharp/ConsoleApp3/for/for.csproj" Id="e6714fbf-1cff-4824-a5f6-f2c8203646f3" />
+  <Project Path="D:/CSharp/ConsoleApp3/if/if.csproj" Id="dd01ac52-b1dc-4728-a4e3-946d921b78d9" />
+  <Project Path="D:/CSharp/ConsoleApp3/ifelse/ifelse.csproj" Id="0cce6271-8377-45f7-8a8b-ce222919654f" />
+  <Project Path="D:/CSharp/ConsoleApp3/Jianhuashijian5/Jianhuashijian5.csproj" Id="a7cfe1c6-a2e8-4aed-91b9-c3966a2c6d03" />
+  <Project Path="D:/CSharp/ConsoleApp3/myweituo/myweituo.csproj" Id="118337ea-3643-4c66-b14b-57b1e8bd584a" />
+  <Project Path="D:/CSharp/ConsoleApp3/ref/ref.csproj" Id="f068088d-6007-478e-9b2d-0ae63a657fcc" />
+  <Project Path="D:/CSharp/ConsoleApp3/shijian1/shijian1.csproj" Id="49ad9387-2a66-49df-8476-e4b71e94ee11" />
+  <Project Path="D:/CSharp/ConsoleApp3/shijian2/shijian2.csproj" Id="c8de6e20-0246-4b71-a73b-5d7813239110" />
+  <Project Path="D:/CSharp/ConsoleApp3/shijian3/shijian3.csproj" Id="07dc3e54-7aab-4a0d-9557-14ca106b8eda" />
+  <Project Path="D:/CSharp/ConsoleApp3/shijian5/shijian5.csproj" Id="8e4636d3-7c8f-479f-a2d8-a47bcdfc59e9" />
+  <Project Path="D:/CSharp/ConsoleApp3/switch/trycatch.csproj" Id="c4711ba9-3512-4706-b300-960ee169d713" />
+  <Project Path="D:/CSharp/ConsoleApp3/while/while.csproj" Id="c7a82f38-9568-4382-8876-a0e4ce7da156" />
+  <Project Path="jicheng/jicheng.csproj" Id="c8d079b2-59b1-4e86-8dd1-e6d5ae3b9bfe" />
+</Solution>

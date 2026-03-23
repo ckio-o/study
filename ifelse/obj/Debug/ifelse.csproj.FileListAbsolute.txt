@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\ifelse\bin\Debug\ifelse.exe.config
+D:\CSharp\ConsoleApp3\ifelse\bin\Debug\ifelse.exe
+D:\CSharp\ConsoleApp3\ifelse\bin\Debug\ifelse.pdb
+D:\CSharp\ConsoleApp3\ifelse\obj\Debug\ifelse.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\ifelse\obj\Debug\ifelse.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\ifelse\obj\Debug\ifelse.exe
+D:\CSharp\ConsoleApp3\ifelse\obj\Debug\ifelse.pdb

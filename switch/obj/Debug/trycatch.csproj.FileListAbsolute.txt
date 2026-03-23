@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\switch\bin\Debug\@switch.exe.config
+D:\CSharp\ConsoleApp3\switch\bin\Debug\@switch.exe
+D:\CSharp\ConsoleApp3\switch\bin\Debug\@switch.pdb
+D:\CSharp\ConsoleApp3\switch\obj\Debug\trycatch.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\switch\obj\Debug\trycatch.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\switch\obj\Debug\@switch.exe
+D:\CSharp\ConsoleApp3\switch\obj\Debug\@switch.pdb

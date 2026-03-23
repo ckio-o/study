@@ -1,0 +1,7 @@
+D:\CSharp\ConsoleApp3\canshu\bin\Debug\canshu.exe.config
+D:\CSharp\ConsoleApp3\canshu\bin\Debug\canshu.exe
+D:\CSharp\ConsoleApp3\canshu\bin\Debug\canshu.pdb
+D:\CSharp\ConsoleApp3\canshu\obj\Debug\canshu.csproj.AssemblyReference.cache
+D:\CSharp\ConsoleApp3\canshu\obj\Debug\canshu.csproj.CoreCompileInputs.cache
+D:\CSharp\ConsoleApp3\canshu\obj\Debug\canshu.exe
+D:\CSharp\ConsoleApp3\canshu\obj\Debug\canshu.pdb
